@@ -6,7 +6,7 @@
 - **GitHub Pages：** https://open940112-boop.github.io/resume-clinic/
 - **GitHub 儲存庫：** https://github.com/open940112-boop/resume-clinic
 - **試算表檢視：** [履歷健檢預約資料](https://docs.google.com/spreadsheets/d/1v5ogiPZ0F8Hj_vYk6JUOFDd_FGBwT-yW4tNOe0dg9ig/edit?usp=sharing)
-- **版本：** 前端 v3；後端 API v1
+- **版本：** 前端 v4；後端 API v1
 
 ## 架構與報名流程
 

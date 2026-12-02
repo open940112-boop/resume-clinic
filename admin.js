@@ -1,4 +1,4 @@
-const FRONTEND_VERSION = 3;
+const FRONTEND_VERSION = 4;
 const SESSION_KEY = "resumeClinicAdminSession";
 const HEADERS = ["時間", "查詢碼", "狀態", "姓名", "Email", "電話", "時段", "想應徵的職務", "候補順位"];
 const adminState = { password: "", registrations: [], info: null };
