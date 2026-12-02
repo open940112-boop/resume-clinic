@@ -6,7 +6,7 @@
 - **GitHub Pages：** https://open940112-boop.github.io/resume-clinic/
 - **GitHub 儲存庫：** https://github.com/open940112-boop/resume-clinic
 - **試算表檢視：** [履歷健檢預約資料](https://docs.google.com/spreadsheets/d/1v5ogiPZ0F8Hj_vYk6JUOFDd_FGBwT-yW4tNOe0dg9ig/edit?usp=sharing)
-- **版本：** 前端 v2；後端 API v1
+- **版本：** 前端 v3；後端 API v1
 
 ## 架構與報名流程
 
@@ -24,7 +24,7 @@ flowchart LR
 3. Apps Script 以 `LockService.getScriptLock()` 鎖住報名流程，在鎖內重新驗證資料、截止時間、Email 是否已有有效報名及時段是否仍可用，再寫入試算表並回傳查詢碼。前端顯示正取或候補結果。
 4. 正取者取消時，後端將原列標記為「已取消」，並把候補隊首改為正取，分配剛空出的時段。
 
-GitHub Pages 提供靜態前端；報名資料只由 Apps Script 後端存取 Google 試算表。瀏覽器呼叫後端時不設定 `Content-Type`，避免 CORS 預檢。
+GitHub Pages 提供靜態前端；報名資料只由 Apps Script 後端存取 Google 試算表。瀏覽器呼叫後端時不設定 `Content-Type`，避免 CORS 預檢。預約頁與管理頁載入時都會讀取 `info`，顯示目前 API 版本。
 
 ## API 說明
 

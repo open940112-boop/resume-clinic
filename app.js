@@ -1,4 +1,4 @@
-const FRONTEND_VERSION = 2;
+const FRONTEND_VERSION = 3;
 const state = { info: null, selectedSlot: "", submitting: false };
 const $ = (id) => document.getElementById(id);
 

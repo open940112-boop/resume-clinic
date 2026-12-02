@@ -1,4 +1,4 @@
-const FRONTEND_VERSION = 2;
+const FRONTEND_VERSION = 3;
 const SESSION_KEY = "resumeClinicAdminSession";
 const HEADERS = ["時間", "查詢碼", "狀態", "姓名", "Email", "電話", "時段", "想應徵的職務", "候補順位"];
 const adminState = { password: "", registrations: [], info: null };
@@ -98,3 +98,7 @@ $("exportButton").addEventListener("click", () => {
 
 const saved = sessionStorage.getItem(SESSION_KEY);
 if (saved) loadDashboard(saved).catch((error) => { sessionStorage.removeItem(SESSION_KEY); setLoginMessage(error.message); });
+apiRequest({ action: "info" }).then((info) => {
+  adminState.info = info;
+  $("apiVersion").textContent = `API v${info.apiVersion}`;
+}).catch(() => {});
